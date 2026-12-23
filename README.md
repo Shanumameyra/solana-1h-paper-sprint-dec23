@@ -1,8 +1,8 @@
 # Solana 1H Paper Sprint Bot
 
 [![make.fun competition](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
-[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/Shanumameyra/solana-1h-paper-sprint-bot/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
-[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/Shanumameyra/solana-1h-paper-sprint-bot/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![rank](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/Shanumameyra/solana-1h-paper-sprint-dec23/rank.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
+[![reward](https://make.fun/badge/u-bryanphan-solana-1h-bar-paper-fa2d5333/Shanumameyra/solana-1h-paper-sprint-dec23/reward.svg)](https://make.fun/bounty/u-bryanphan-solana-1h-bar-paper-fa2d5333)
 
 A deterministic paper-trading bot for make.fun's `solana-bars-1h` template
 (`bars-forward-72h`, ranked by `net_pnl`). Paper money only; no real funds
